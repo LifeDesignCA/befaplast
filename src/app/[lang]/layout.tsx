@@ -16,6 +16,7 @@ import {
 import { getDictionary } from "@/i18n/get-dictionary";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { FloatingQuickActions } from "@/components/FloatingQuickActions";
 import "../globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -105,6 +106,7 @@ export default async function LangLayout({
         <Header lang={lang} dict={dict} />
         <main className="flex-1">{children}</main>
         <Footer lang={lang} dict={dict} />
+        <FloatingQuickActions lang={lang} />
       </body>
     </html>
   );
