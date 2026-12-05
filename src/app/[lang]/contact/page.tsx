@@ -18,9 +18,9 @@ export default async function ContactPage({
   return (
     <div className="flex flex-col">
       {/* Page Header */}
-      <section className="bg-[#0A1628] text-white bg-blueprint-dark border-b border-white/10 py-16 lg:py-24">
+      <section className="bg-[#062019] text-white bg-blueprint-dark border-b border-white/10 py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-mono font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
+          <p className="text-xs font-mono font-semibold uppercase tracking-[0.18em] text-[#6EE7B7]">
             {dict.contactPage.eyebrow}
           </p>
           <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight max-w-3xl">

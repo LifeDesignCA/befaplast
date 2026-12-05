@@ -101,7 +101,7 @@ export default async function LangLayout({
       dir={rtl ? "rtl" : "ltr"}
       className={`${plusJakarta.variable} ${inter.variable} ${jetbrainsMono.variable} ${cairo.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-white text-slate-900 selection:bg-[#2563EB] selection:text-white">
+      <body className="min-h-full flex flex-col bg-white text-slate-900 selection:bg-[#059669] selection:text-white">
         <Header lang={lang} dict={dict} />
         <main className="flex-1">{children}</main>
         <Footer lang={lang} dict={dict} />

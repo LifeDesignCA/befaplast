@@ -20,9 +20,9 @@ export default async function ExpertisesPage({
   return (
     <div className="flex flex-col">
       {/* Page Hero Banner */}
-      <section className="bg-[#0A1628] text-white bg-blueprint-dark border-b border-white/10 py-16 lg:py-24">
+      <section className="bg-[#062019] text-white bg-blueprint-dark border-b border-white/10 py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-mono font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
+          <p className="text-xs font-mono font-semibold uppercase tracking-[0.18em] text-[#6EE7B7]">
             {dict.expertisePage.eyebrow}
           </p>
           <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight max-w-3xl">
@@ -50,7 +50,7 @@ export default async function ExpertisesPage({
                     reversed ? "lg:order-2" : "lg:order-1"
                   }`}
                 >
-                  <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-[#0A1628]">
+                  <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-[#062019]">
                     <Image
                       src={assetUrl(pillar.image)}
                       alt={pillar.imageAlt}
@@ -58,7 +58,7 @@ export default async function ExpertisesPage({
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       className="object-cover"
                     />
-                    <div className="absolute top-4 start-4 font-mono text-xs font-bold bg-[#2563EB] text-white px-3 py-1 rounded-md">
+                    <div className="absolute top-4 start-4 font-mono text-xs font-bold bg-[#059669] text-white px-3 py-1 rounded-md">
                       {pillar.number} · {pillar.tag}
                     </div>
                   </div>
@@ -69,10 +69,10 @@ export default async function ExpertisesPage({
                     reversed ? "lg:order-1" : "lg:order-2"
                   }`}
                 >
-                  <span className="font-mono text-xs font-semibold uppercase tracking-widest text-[#2563EB]">
+                  <span className="font-mono text-xs font-semibold uppercase tracking-widest text-[#059669]">
                     {pillar.tag}
                   </span>
-                  <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold text-[#0A1628] tracking-tight">
+                  <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold text-[#062019] tracking-tight">
                     {pillar.title}
                   </h2>
                   <p className="mt-4 text-slate-600 leading-relaxed">
@@ -85,7 +85,7 @@ export default async function ExpertisesPage({
                         key={bullet}
                         className="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed"
                       >
-                        <CheckCircle2 className="w-4 h-4 text-[#2563EB] shrink-0 mt-1" />
+                        <CheckCircle2 className="w-4 h-4 text-[#059669] shrink-0 mt-1" />
                         <span>{bullet}</span>
                       </li>
                     ))}
@@ -96,7 +96,7 @@ export default async function ExpertisesPage({
                       <span
                         key={mat}
                         dir="ltr"
-                        className="rounded-md bg-slate-100 border border-slate-200 px-3 py-1 font-mono text-xs font-semibold text-[#0A1628]"
+                        className="rounded-md bg-slate-100 border border-slate-200 px-3 py-1 font-mono text-xs font-semibold text-[#062019]"
                       >
                         {mat}
                       </span>
@@ -110,10 +110,10 @@ export default async function ExpertisesPage({
       </section>
 
       {/* Machine Park Capacity Strip */}
-      <section className="py-16 bg-[#0F1E36] text-white border-y border-white/10">
+      <section className="py-16 bg-[#0B2C22] text-white border-y border-white/10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">
-            <p className="text-xs font-mono font-semibold uppercase tracking-[0.18em] text-[#EA580C]">
+            <p className="text-xs font-mono font-semibold uppercase tracking-[0.18em] text-[#A3E635]">
               {dict.machinePark.eyebrow}
             </p>
             <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold text-white">
@@ -134,7 +134,7 @@ export default async function ExpertisesPage({
                   <span className="font-mono text-3xl font-extrabold text-white">
                     {spec.value}
                   </span>
-                  <span className="font-mono text-xs font-semibold uppercase text-[#60A5FA]">
+                  <span className="font-mono text-xs font-semibold uppercase text-[#6EE7B7]">
                     {spec.unit}
                   </span>
                 </div>
@@ -154,7 +154,7 @@ export default async function ExpertisesPage({
       <section className="py-16 lg:py-24 bg-slate-50 border-y border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0A1628] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#062019] tracking-tight">
               {dict.expertisePage.materialsTableTitle}
             </h2>
             <p className="mt-3 text-slate-600 leading-relaxed">
@@ -165,7 +165,7 @@ export default async function ExpertisesPage({
           <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-xs">
             <table className="w-full text-start border-collapse">
               <thead>
-                <tr className="bg-[#0A1628] text-white text-xs font-mono uppercase tracking-wider">
+                <tr className="bg-[#062019] text-white text-xs font-mono uppercase tracking-wider">
                   <th className="py-4 px-5 text-start font-semibold">
                     {dict.expertisePage.tableHeaders.polymer}
                   </th>
@@ -183,10 +183,10 @@ export default async function ExpertisesPage({
               <tbody className="divide-y divide-slate-200 text-sm">
                 {dict.expertisePage.materialsRows.map((row) => (
                   <tr key={row.polymer} className="hover:bg-slate-50/80 transition-colors">
-                    <td className="py-4 px-5 font-mono font-bold text-[#1D4ED8] whitespace-nowrap">
+                    <td className="py-4 px-5 font-mono font-bold text-[#047857] whitespace-nowrap">
                       {row.polymer}
                     </td>
-                    <td className="py-4 px-5 font-medium text-[#0A1628] whitespace-nowrap">
+                    <td className="py-4 px-5 font-medium text-[#062019] whitespace-nowrap">
                       {row.process}
                     </td>
                     <td className="py-4 px-5 text-slate-600">{row.properties}</td>
@@ -200,10 +200,10 @@ export default async function ExpertisesPage({
       </section>
 
       {/* CTA Band */}
-      <section className="py-16 bg-[#0A1628] text-white">
+      <section className="py-16 bg-[#062019] text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
           <div className="max-w-2xl">
-            <p className="text-xs font-mono uppercase tracking-[0.18em] text-[#60A5FA]">
+            <p className="text-xs font-mono uppercase tracking-[0.18em] text-[#6EE7B7]">
               {dict.ctaBand.eyebrow}
             </p>
             <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold">
@@ -215,7 +215,7 @@ export default async function ExpertisesPage({
           </div>
           <Link
             href={`/${lang}/contact`}
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-6 py-3.5 text-sm font-semibold transition-colors shrink-0"
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#059669] hover:bg-[#047857] text-white px-6 py-3.5 text-sm font-semibold transition-colors shrink-0"
           >
             <span>{dict.ctaBand.primaryCta}</span>
             <ArrowRight className="w-4 h-4 rtl:rotate-180" />

@@ -47,8 +47,8 @@ jobs:
             <meta http-equiv="refresh" content="0; url=./fr/" />
             <script>window.location.replace("./fr/");</script>
           </head>
-          <body style="background:#0A1628;color:#fff;font-family:sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;">
-            <p>Redirection vers <a href="./fr/" style="color:#60A5FA;">BEFAPLAST</a>…</p>
+          <body style="background:#062019;color:#fff;font-family:sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;">
+            <p>Redirection vers <a href="./fr/" style="color:#34D399;">BEFAPLAST</a>…</p>
           </body>
           </html>
           EOF

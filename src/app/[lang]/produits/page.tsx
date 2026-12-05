@@ -19,9 +19,9 @@ export default async function ProductsPage({
   return (
     <div className="flex flex-col">
       {/* Page Header */}
-      <section className="bg-[#0A1628] text-white bg-blueprint-dark border-b border-white/10 py-16 lg:py-24">
+      <section className="bg-[#062019] text-white bg-blueprint-dark border-b border-white/10 py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-mono font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
+          <p className="text-xs font-mono font-semibold uppercase tracking-[0.18em] text-[#6EE7B7]">
             {dict.productsPage.eyebrow}
           </p>
           <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight max-w-3xl">
@@ -39,10 +39,10 @@ export default async function ProductsPage({
           <ProductCatalog lang={lang} dict={dict} />
 
           {/* Custom OEM Banner */}
-          <div className="mt-16 rounded-2xl bg-[#0A1628] text-white p-8 sm:p-10 bg-blueprint-dark border border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div className="mt-16 rounded-2xl bg-[#062019] text-white p-8 sm:p-10 bg-blueprint-dark border border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
             <div className="flex items-start gap-4 max-w-2xl">
-              <div className="w-12 h-12 rounded-xl bg-[#2563EB]/20 border border-[#3B82F6]/40 flex items-center justify-center shrink-0">
-                <Wrench className="w-6 h-6 text-[#60A5FA]" />
+              <div className="w-12 h-12 rounded-xl bg-[#059669]/20 border border-[#34D399]/40 flex items-center justify-center shrink-0">
+                <Wrench className="w-6 h-6 text-[#6EE7B7]" />
               </div>
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold">
@@ -55,7 +55,7 @@ export default async function ProductsPage({
             </div>
             <Link
               href={`/${lang}/contact`}
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-6 py-3.5 text-sm font-semibold transition-colors shrink-0"
+              className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#059669] hover:bg-[#047857] text-white px-6 py-3.5 text-sm font-semibold transition-colors shrink-0"
             >
               <span>{dict.productsPage.customBannerCta}</span>
               <ArrowRight className="w-4 h-4 rtl:rotate-180" />

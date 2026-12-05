@@ -46,8 +46,8 @@ export function ProductCatalog({ lang, dict, limit }: ProductCatalogProps) {
               onClick={() => setActiveCategory(cat)}
               className={`px-4 py-2 rounded-lg text-sm font-medium transition-all border cursor-pointer ${
                 active
-                  ? "bg-[#0A1628] text-white border-[#0A1628] shadow-sm"
-                  : "bg-white text-slate-700 border-slate-200 hover:border-slate-300 hover:bg-slate-50"
+                  ? "bg-[#059669] text-white border-[#059669] shadow-sm shadow-emerald-900/15"
+                  : "bg-white text-slate-700 border-emerald-900/15 hover:border-[#10B981] hover:bg-emerald-50/60"
               }`}
             >
               {dict.products.categories[cat]}
@@ -61,10 +61,10 @@ export function ProductCatalog({ lang, dict, limit }: ProductCatalogProps) {
         {displayed.map((product) => (
           <article
             key={product.id}
-            className="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden flex flex-col hover:border-[#2563EB]/50 hover:shadow-xl hover:shadow-slate-900/5 transition-all duration-300"
+            className="group bg-white rounded-2xl border border-slate-200/90 overflow-hidden flex flex-col hover:border-[#10B981]/70 hover:-translate-y-1 hover:shadow-xl hover:shadow-emerald-950/10 transition-all duration-300"
           >
             {/* Visual */}
-            <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-900">
+            <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#062019]">
               <Image
                 src={assetUrl(product.image)}
                 alt={product.name}
@@ -72,9 +72,9 @@ export function ProductCatalog({ lang, dict, limit }: ProductCatalogProps) {
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0A1628]/80 via-[#0A1628]/15 to-transparent" />
-              <div className="absolute top-3.5 start-3.5 inline-flex items-center gap-1.5 rounded-md bg-[#0A1628]/85 backdrop-blur-sm border border-white/15 px-2.5 py-1 text-[11px] font-mono text-white">
-                <Layers className="w-3 h-3 text-[#3B82F6]" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#062019]/80 via-[#062019]/10 to-transparent" />
+              <div className="absolute top-3.5 start-3.5 inline-flex items-center gap-1.5 rounded-md bg-[#062019]/85 backdrop-blur-sm border border-emerald-300/25 px-2.5 py-1 text-[11px] font-mono text-white">
+                <Layers className="w-3 h-3 text-[#34D399]" />
                 <span>{product.process}</span>
               </div>
               <div className="absolute bottom-3.5 start-3.5 end-3.5 flex flex-wrap gap-1.5">
@@ -82,7 +82,7 @@ export function ProductCatalog({ lang, dict, limit }: ProductCatalogProps) {
                   <span
                     key={poly}
                     dir="ltr"
-                    className="rounded bg-white/95 text-[#0A1628] px-2 py-0.5 font-mono text-[10.5px] font-semibold tracking-tight"
+                    className="rounded bg-white/95 text-[#062019] px-2 py-0.5 font-mono text-[10.5px] font-semibold tracking-tight"
                   >
                     {poly}
                   </span>
@@ -92,10 +92,10 @@ export function ProductCatalog({ lang, dict, limit }: ProductCatalogProps) {
 
             {/* Content */}
             <div className="p-6 flex-1 flex flex-col">
-              <p className="text-xs font-mono uppercase tracking-wider text-[#2563EB] font-semibold">
+              <p className="text-xs font-mono uppercase tracking-wider text-[#059669] font-semibold">
                 {product.subtitle}
               </p>
-              <h3 className="mt-1.5 text-lg font-bold text-[#0A1628] leading-snug">
+              <h3 className="mt-1.5 text-lg font-bold text-[#062019] leading-snug">
                 {product.name}
               </h3>
               <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
@@ -108,7 +108,7 @@ export function ProductCatalog({ lang, dict, limit }: ProductCatalogProps) {
                     key={spec}
                     className="flex items-start gap-2 text-xs text-slate-600 leading-relaxed"
                   >
-                    <CheckCircle2 className="w-3.5 h-3.5 text-[#2563EB] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#10B981] shrink-0 mt-0.5" />
                     <span>{spec}</span>
                   </li>
                 ))}
@@ -119,7 +119,7 @@ export function ProductCatalog({ lang, dict, limit }: ProductCatalogProps) {
                   href={`/${lang}/contact?produit=${encodeURIComponent(
                     product.name
                   )}`}
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#0A1628] group-hover:text-[#1D4ED8] transition-colors"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#062019] group-hover:text-[#059669] transition-colors"
                 >
                   <span>{dict.products.requestQuoteForProduct}</span>
                   <ArrowRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 transition-transform" />

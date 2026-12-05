@@ -12,15 +12,15 @@ interface FooterProps {
 
 export function Footer({ lang, dict }: FooterProps) {
   return (
-    <footer className="bg-[#0A1628] text-slate-300 border-t border-white/10">
+    <footer className="bg-[#062019] text-emerald-100/80 border-t border-emerald-400/15">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-16 pb-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-emerald-400/15">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">
             <Link href={`/${lang}`} className="inline-block">
               <BefaplastLogo variant="light" />
             </Link>
-            <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
+            <p className="text-sm text-emerald-100/65 leading-relaxed max-w-sm">
               {dict.footer.description}
             </p>
             <div className="flex items-center gap-2 pt-1">
@@ -30,8 +30,8 @@ export function Footer({ lang, dict }: FooterProps) {
                   href={`/${loc}`}
                   className={`px-2.5 py-1 rounded text-xs font-medium border transition-colors ${
                     loc === lang
-                      ? "bg-[#2563EB] text-white border-[#2563EB]"
-                      : "border-white/15 text-slate-400 hover:text-white hover:border-white/30"
+                      ? "bg-[#059669] text-white border-[#059669]"
+                      : "border-emerald-300/20 text-emerald-100/70 hover:text-white hover:border-emerald-300/40"
                   }`}
                 >
                   {localeLabels[loc].native}
@@ -116,11 +116,11 @@ export function Footer({ lang, dict }: FooterProps) {
             </h3>
             <ul className="space-y-3 text-sm text-slate-400">
               <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#3B82F6] shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#34D399] shrink-0 mt-0.5" />
                 <span>{dict.contactInfo.addressValue}</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#EA580C] shrink-0" />
+                <Phone className="w-4 h-4 text-[#84CC16] shrink-0" />
                 <a
                   href="tel:+212523324890"
                   dir="ltr"
@@ -130,7 +130,7 @@ export function Footer({ lang, dict }: FooterProps) {
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#3B82F6] shrink-0" />
+                <Mail className="w-4 h-4 text-[#34D399] shrink-0" />
                 <a
                   href="mailto:contact@befaplast.ma"
                   dir="ltr"

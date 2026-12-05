@@ -55,7 +55,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
           <CheckCircle2 className="w-7 h-7 text-emerald-600" />
         </div>
         <div className="space-y-2">
-          <h3 className="text-2xl font-bold text-[#0A1628]">
+          <h3 className="text-2xl font-bold text-[#062019]">
             {dict.quoteForm.successTitle}
           </h3>
           {referenceId && (
@@ -92,7 +92,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
                 message: "",
               });
             }}
-            className="inline-flex items-center gap-2 rounded-lg bg-[#0A1628] hover:bg-[#1D4ED8] text-white px-5 py-2.5 text-sm font-semibold transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 rounded-lg bg-[#062019] hover:bg-[#059669] text-white px-5 py-2.5 text-sm font-semibold transition-colors cursor-pointer"
           >
             <RefreshCw className="w-4 h-4" />
             <span>{dict.quoteForm.resetButton}</span>
@@ -122,7 +122,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
               setFormState((s) => ({ ...s, fullName: e.target.value }))
             }
             placeholder={f.fullNamePlaceholder}
-            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#0A1628] placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 transition-all"
+            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#062019] placeholder:text-slate-400 focus:border-[#10B981] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10B981]/20 transition-all"
           />
         </div>
         <div>
@@ -137,7 +137,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
               setFormState((s) => ({ ...s, company: e.target.value }))
             }
             placeholder={f.companyPlaceholder}
-            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#0A1628] placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 transition-all"
+            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#062019] placeholder:text-slate-400 focus:border-[#10B981] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10B981]/20 transition-all"
           />
         </div>
       </div>
@@ -156,7 +156,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
               setFormState((s) => ({ ...s, email: e.target.value }))
             }
             placeholder={f.emailPlaceholder}
-            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#0A1628] placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 transition-all"
+            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#062019] placeholder:text-slate-400 focus:border-[#10B981] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10B981]/20 transition-all"
           />
         </div>
         <div>
@@ -172,7 +172,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
               setFormState((s) => ({ ...s, phone: e.target.value }))
             }
             placeholder={f.phonePlaceholder}
-            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#0A1628] placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 transition-all"
+            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#062019] placeholder:text-slate-400 focus:border-[#10B981] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10B981]/20 transition-all"
           />
         </div>
       </div>
@@ -187,7 +187,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
             onChange={(e) =>
               setFormState((s) => ({ ...s, process: e.target.value }))
             }
-            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3 py-2.5 text-sm text-[#0A1628] focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 transition-all"
+            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3 py-2.5 text-sm text-[#062019] focus:border-[#10B981] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10B981]/20 transition-all"
           >
             <option value="injection">{f.processOptions.injection}</option>
             <option value="thermoforming">{f.processOptions.thermoforming}</option>
@@ -205,7 +205,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
             onChange={(e) =>
               setFormState((s) => ({ ...s, sector: e.target.value }))
             }
-            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3 py-2.5 text-sm text-[#0A1628] focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 transition-all"
+            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3 py-2.5 text-sm text-[#062019] focus:border-[#10B981] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10B981]/20 transition-all"
           >
             <option value="industry">{f.sectorOptions.industry}</option>
             <option value="packaging">{f.sectorOptions.packaging}</option>
@@ -225,7 +225,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
             onChange={(e) =>
               setFormState((s) => ({ ...s, volume: e.target.value }))
             }
-            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3 py-2.5 text-sm text-[#0A1628] focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 transition-all"
+            className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3 py-2.5 text-sm text-[#062019] focus:border-[#10B981] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10B981]/20 transition-all"
           >
             <option value="prototype">{f.volumeOptions.prototype}</option>
             <option value="medium">{f.volumeOptions.medium}</option>
@@ -247,19 +247,19 @@ export function QuoteForm({ dict }: QuoteFormProps) {
             setFormState((s) => ({ ...s, message: e.target.value }))
           }
           placeholder={f.messagePlaceholder}
-          className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#0A1628] placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 transition-all resize-y"
+          className="w-full rounded-lg border border-slate-300 bg-slate-50/50 px-3.5 py-2.5 text-sm text-[#062019] placeholder:text-slate-400 focus:border-[#10B981] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#10B981]/20 transition-all resize-y"
         />
       </div>
 
       <div className="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <p className="inline-flex items-center gap-2 text-xs text-slate-500">
-          <ShieldCheck className="w-4 h-4 text-[#2563EB] shrink-0" />
+          <ShieldCheck className="w-4 h-4 text-[#10B981] shrink-0" />
           <span>{dict.quoteForm.responseGuarantee}</span>
         </p>
         <button
           type="submit"
           disabled={status === "submitting"}
-          className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#1D4ED8] hover:bg-[#1E40AF] disabled:opacity-60 text-white px-6 py-3 text-sm font-semibold shadow-sm transition-all cursor-pointer shrink-0"
+          className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#059669] hover:bg-[#047857] disabled:opacity-60 text-white px-6 py-3 text-sm font-semibold shadow-sm transition-all cursor-pointer shrink-0"
         >
           <Send className="w-4 h-4 rtl:-scale-x-100" />
           <span>
