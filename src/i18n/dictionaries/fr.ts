@@ -8,7 +8,7 @@ export const fr: Dictionary = {
     siteName: "BEFAPLAST",
   },
   topbar: {
-    location: "Mohammedia · Axe Industriel Casablanca–Rabat, Maroc",
+    location: "144 Rue Mohamed Smiha, Casablanca · Axe Industriel Casablanca–Mohammedia",
     specialty: "Injection Plastique & Thermoformage Industriel",
     hours: "Lun – Ven : 08h30 – 18h00",
   },
@@ -231,16 +231,16 @@ export const fr: Dictionary = {
       {
         id: "precision-components",
         category: "injection",
-        name: "Composants Mécaniques & Fixations",
-        subtitle: "Pièces fonctionnelles série",
+        name: "Pieds, Supports Techniques (Formes L & I) & Fixations",
+        subtitle: "Pièces injectées grande série",
         description:
-          "Engrenages techniques, guides, entretoises, colliers et raccords injectés avec tolérances serrées pour l'industrie manufacturière.",
-        polymers: ["PA66-GF", "POM", "PP", "PEHD"],
+          "Fabrication en grande série de pieds et supports techniques injectés en forme L (3 cm, 5 cm) et forme I (5 cm), ainsi que guides, entretoises et pièces mécaniques de précision.",
+        polymers: ["PP", "PEHD", "PA66-GF", "ABS"],
         process: "Injection plastique",
         specs: [
-          "Excellente tenue mécanique et résistance à l'usure",
-          "Stabilité dimensionnelle sur longues séries",
-          "Contrôle métrologique par lot de production",
+          "Profils standards & sur mesure : forme L (3 cm & 5 cm), forme I (5 cm)",
+          "Stabilité dimensionnelle sur lots industriels (+25 000 pcs)",
+          "Excellente tenue mécanique, résistance aux chocs et contrôle par lot",
         ],
         image: "/images/injection-precision.jpg",
       },
@@ -461,11 +461,14 @@ export const fr: Dictionary = {
     resetButton: "Envoyer une autre demande",
   },
   contactInfo: {
-    title: "Coordonnées & Site Industriel",
+    title: "Coordonnées & Siège",
     subtitle:
-      "Échangez directement avec notre service commercial et technique à Mohammedia.",
-    addressLabel: "Siège & Usine",
-    addressValue: "Lot 48, Zone Industrielle Sud-Ouest, 28810 Mohammedia, Maroc",
+      "Échangez directement avec notre service commercial et technique à Casablanca.",
+    addressLabel: "Adresse & Siège Social",
+    addressValue:
+      "144 Rue Mohamed Smiha, Résidence Jawharat Med Smiha, 6ème étage, Appt 35, Casablanca, Maroc",
+    iceLabel: "ICE",
+    iceValue: "003307411000043",
     phoneLabel: "Téléphone commercial",
     phoneValue: "+212 5 23 32 48 90",
     emailLabel: "Email commercial",
@@ -473,8 +476,8 @@ export const fr: Dictionary = {
     hoursLabel: "Horaires d'ouverture",
     hoursValue: "Lundi – Vendredi : 08h30 – 18h00 · Samedi : 09h00 – 13h00",
     whatsappCta: "Contacter via WhatsApp B2B (+212 6 61 48 92 30)",
-    mapTitle: "Zone Industrielle Sud-Ouest — Mohammedia",
-    mapSubtitle: "À 25 min du Port de Casablanca · Accès direct autoroute A1",
+    mapTitle: "144 Rue Mohamed Smiha — Casablanca",
+    mapSubtitle: "Centre d'affaires Casablanca · À 5 min du Port de Casablanca & axe industriel Mohammedia",
   },
   aboutPage: {
     eyebrow: "À PROPOS DE BEFAPLAST",
@@ -490,8 +493,9 @@ export const fr: Dictionary = {
     identityTitle: "Fiche d'identité",
     identityItems: [
       { label: "Raison sociale", value: "BEFAPLAST SARL" },
+      { label: "ICE", value: "003307411000043" },
+      { label: "Siège social", value: "144 Rue Mohamed Smiha, Rés. Jawharat Med Smiha, 6ème étg, Appt 35, Casablanca" },
       { label: "Activité principale", value: "Transformation des matières plastiques (Injection & Thermoformage)" },
-      { label: "Implantation", value: "Mohammedia, Maroc" },
       { label: "Marchés desservis", value: "Maroc, Afrique de l'Ouest & Export Europe" },
     ],
     valuesTitle: "Nos 4 piliers d'engagement",
@@ -594,7 +598,7 @@ export const fr: Dictionary = {
     expertiseTitle: "Procédés",
     contactTitle: "Contact",
     rights: "BEFAPLAST SARL. Tous droits réservés.",
-    legal: "Mohammedia, Maroc · Plasturgie Industrielle",
+    legal: "Casablanca, Maroc · ICE 003307411000043 · Plasturgie Industrielle",
     madeInMorocco: "Fabriqué avec précision au Maroc",
   },
 };

@@ -53,7 +53,7 @@ const showcaseByLang: Record<Locale, SiteShowcaseCopy> = {
     breadcrumbSite: "Befaplast Maroc",
     heroTitle: "BEFAPLAST MAROC",
     heroSubtitle:
-      "Site industriel de Mohammedia · Injection plastique de précision, thermoformage & emballage industriel",
+      "Casablanca – Mohammedia · Injection plastique de précision, thermoformage & emballage industriel",
     contactCardTitle: "CONTACT",
     legalEntityLabel: "ENTITÉ JURIDIQUE",
     factoryPhoneLabel: "Numéro de téléphone usine",
@@ -142,7 +142,7 @@ const showcaseByLang: Record<Locale, SiteShowcaseCopy> = {
     breadcrumbSite: "Befaplast Morocco",
     heroTitle: "BEFAPLAST MOROCCO",
     heroSubtitle:
-      "Mohammedia Industrial Plant · Precision Plastic Injection Molding, Thermoforming & Industrial Packaging",
+      "Casablanca – Mohammedia · Precision Plastic Injection Molding, Thermoforming & Industrial Packaging",
     contactCardTitle: "CONTACT",
     legalEntityLabel: "LEGAL ENTITY",
     factoryPhoneLabel: "Plant phone number",
@@ -231,7 +231,7 @@ const showcaseByLang: Record<Locale, SiteShowcaseCopy> = {
     breadcrumbSite: "بيفابلاست المغرب",
     heroTitle: "BEFAPLAST المغرب",
     heroSubtitle:
-      "الوحدة الصناعية بالمحمدية · الحقن البلاستيكي الدقيق، التشكيل الحراري والتغليف الصناعي",
+      "الدار البيضاء – المحمدية · الحقن البلاستيكي الدقيق، التشكيل الحراري والتغليف الصناعي",
     contactCardTitle: "بيانات الاتصال",
     legalEntityLabel: "الكيان القانوني",
     factoryPhoneLabel: "هاتف المصنع",
@@ -407,6 +407,15 @@ export default async function HomePage({
                       {s.legalEntityLabel}
                     </p>
                     <p className="font-bold text-slate-700 mt-0.5">BEFAPLAST SARL</p>
+                  </div>
+
+                  <div>
+                    <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400">
+                      {dict.contactInfo.iceLabel}
+                    </p>
+                    <p dir="ltr" className="font-mono font-bold text-[#0F2942] mt-0.5">
+                      {dict.contactInfo.iceValue}
+                    </p>
                   </div>
 
                   <div>

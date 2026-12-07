@@ -7,6 +7,7 @@ import {
   MessageSquare,
   Navigation,
   ExternalLink,
+  FileBadge2,
 } from "lucide-react";
 import type { Dictionary } from "@/i18n/types";
 
@@ -36,6 +37,20 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
               </p>
               <p className="mt-0.5 text-sm font-medium text-white">
                 {info.addressValue}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3.5">
+            <div className="w-10 h-10 rounded-lg bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center shrink-0">
+              <FileBadge2 className="w-5 h-5 text-[#6EE7B7]" />
+            </div>
+            <div>
+              <p className="text-xs font-mono uppercase tracking-wider text-emerald-200/65">
+                {info.iceLabel}
+              </p>
+              <p dir="ltr" className="mt-0.5 text-sm font-mono font-semibold text-white">
+                {info.iceValue}
               </p>
             </div>
           </div>
@@ -117,7 +132,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
             </div>
           </div>
           <a
-            href="https://www.google.com/maps/search/?api=1&query=33.6866,-7.3829"
+            href="https://www.google.com/maps/search/?api=1&query=144+Rue+Mohamed+Smiha+Casablanca"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Google Maps"
@@ -129,7 +144,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
         </div>
 
         <a
-          href="https://www.google.com/maps/search/?api=1&query=33.6866,-7.3829"
+          href="https://www.google.com/maps/search/?api=1&query=144+Rue+Mohamed+Smiha+Casablanca"
           target="_blank"
           rel="noopener noreferrer"
           className="block relative h-52 w-full bg-[#062019] overflow-hidden group"
@@ -258,11 +273,11 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
               strokeWidth="2.5"
             />
 
-            {/* BEFAPLAST Pin Label */}
+            {/* BEFAPLAST Casablanca Pin Label */}
             <rect
               x="284"
               y="108"
-              width="128"
+              width="148"
               height="32"
               rx="6"
               fill="#062019"
@@ -273,11 +288,11 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
               x="294"
               y="122"
               fill="#FFFFFF"
-              fontSize="10.5"
+              fontSize="10"
               fontFamily="sans-serif"
               fontWeight="700"
             >
-              BEFAPLAST · ZI Lot 48
+              BEFAPLAST · 144 Med Smiha
             </text>
             <text
               x="294"
@@ -286,7 +301,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
               fontSize="9"
               fontFamily="monospace"
             >
-              33.6866° N, 7.3829° W
+              33.5932° N, 7.6087° W
             </text>
           </svg>
         </a>

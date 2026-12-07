@@ -8,7 +8,7 @@ export const en: Dictionary = {
     siteName: "BEFAPLAST",
   },
   topbar: {
-    location: "Mohammedia · Casablanca–Rabat Industrial Corridor, Morocco",
+    location: "144 Rue Mohamed Smiha, Casablanca · Casablanca–Mohammedia Industrial Axis",
     specialty: "Precision Plastic Injection & Industrial Thermoforming",
     hours: "Mon – Fri: 08:30 – 18:00",
   },
@@ -231,16 +231,16 @@ export const en: Dictionary = {
       {
         id: "precision-components",
         category: "injection",
-        name: "Mechanical Components & Fasteners",
-        subtitle: "Series functional parts",
+        name: "Technical Feet, L & I Brackets & Fasteners",
+        subtitle: "High-volume molded parts",
         description:
-          "Technical gears, guides, spacers, clamps, and fluid connectors molded to tight tolerances for manufacturing lines.",
-        polymers: ["PA66-GF", "POM", "PP", "HDPE"],
+          "High-volume plastic injection of L-shaped (3 cm & 5 cm) and I-shaped (5 cm) technical feet and support profiles, alongside precision guides, spacers, and mechanical fasteners.",
+        polymers: ["PP", "HDPE", "PA66-GF", "ABS"],
         process: "Plastic Injection",
         specs: [
-          "Superior wear resistance and mechanical strength",
-          "Consistent repeatability over high-volume runs",
-          "Batch-level metrological inspection",
+          "Standard & custom profiles: L-shape (3 cm & 5 cm), I-shape (5 cm)",
+          "Consistent dimensional accuracy across large runs (25,000+ pcs)",
+          "High load resistance, impact durability & batch metrology",
         ],
         image: "/images/injection-precision.jpg",
       },
@@ -461,11 +461,14 @@ export const en: Dictionary = {
     resetButton: "Submit another request",
   },
   contactInfo: {
-    title: "Contact & Industrial Site",
+    title: "Contact & Headquarters",
     subtitle:
-      "Connect directly with our commercial and engineering team in Mohammedia.",
-    addressLabel: "Headquarters & Plant",
-    addressValue: "Lot 48, South-West Industrial Zone, 28810 Mohammedia, Morocco",
+      "Connect directly with our commercial and engineering team in Casablanca.",
+    addressLabel: "Headquarters Address",
+    addressValue:
+      "144 Rue Mohamed Smiha, Residence Jawharat Med Smiha, 6th Floor, Apt 35, Casablanca, Morocco",
+    iceLabel: "ICE (Tax ID)",
+    iceValue: "003307411000043",
     phoneLabel: "Sales Desk",
     phoneValue: "+212 5 23 32 48 90",
     emailLabel: "Commercial Email",
@@ -473,8 +476,8 @@ export const en: Dictionary = {
     hoursLabel: "Business Hours",
     hoursValue: "Monday – Friday: 08:30 – 18:00 · Saturday: 09:00 – 13:00",
     whatsappCta: "Chat on B2B WhatsApp (+212 6 61 48 92 30)",
-    mapTitle: "South-West Industrial Zone — Mohammedia",
-    mapSubtitle: "25 min from Port of Casablanca · Direct A1 highway access",
+    mapTitle: "144 Rue Mohamed Smiha — Casablanca",
+    mapSubtitle: "Casablanca Business Center · 5 min from Port of Casablanca & Mohammedia industrial axis",
   },
   aboutPage: {
     eyebrow: "ABOUT BEFAPLAST",
@@ -490,8 +493,9 @@ export const en: Dictionary = {
     identityTitle: "Company Profile",
     identityItems: [
       { label: "Legal Name", value: "BEFAPLAST SARL" },
+      { label: "ICE", value: "003307411000043" },
+      { label: "Headquarters", value: "144 Rue Mohamed Smiha, Res. Jawharat Med Smiha, 6th Floor, Apt 35, Casablanca" },
       { label: "Core Business", value: "Plastic Transformation (Injection Molding & Thermoforming)" },
-      { label: "Location", value: "Mohammedia, Morocco" },
       { label: "Markets Served", value: "Morocco, West Africa & European Export" },
     ],
     valuesTitle: "Our 4 core commitments",
@@ -594,7 +598,7 @@ export const en: Dictionary = {
     expertiseTitle: "Processes",
     contactTitle: "Contact",
     rights: "BEFAPLAST SARL. All rights reserved.",
-    legal: "Mohammedia, Morocco · Industrial Plastics",
+    legal: "Casablanca, Morocco · ICE 003307411000043 · Industrial Plastics",
     madeInMorocco: "Precision manufactured in Morocco",
   },
 };

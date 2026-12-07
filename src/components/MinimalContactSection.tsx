@@ -88,6 +88,15 @@ export function MinimalContactSection({ lang, dict }: MinimalContactSectionProps
 
               <div className="space-y-1">
                 <p className="font-bold text-[#0F2942] uppercase tracking-wider text-xs">
+                  {dict.contactInfo.iceLabel}
+                </p>
+                <p dir="ltr" className="font-mono font-bold text-[#0F2942]">
+                  {dict.contactInfo.iceValue}
+                </p>
+              </div>
+
+              <div className="space-y-1">
+                <p className="font-bold text-[#0F2942] uppercase tracking-wider text-xs">
                   {dict.contactInfo.phoneLabel}
                 </p>
                 <a

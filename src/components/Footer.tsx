@@ -119,6 +119,9 @@ export function Footer({ lang, dict }: FooterProps) {
                 <MapPin className="w-4 h-4 text-[#34D399] shrink-0 mt-0.5" />
                 <span>{dict.contactInfo.addressValue}</span>
               </li>
+              <li className="text-xs font-mono text-emerald-200/80 ps-6" dir="ltr">
+                {dict.contactInfo.iceLabel} : {dict.contactInfo.iceValue}
+              </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-[#84CC16] shrink-0" />
                 <a
