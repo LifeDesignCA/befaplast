@@ -38,6 +38,12 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
               <p className="mt-0.5 text-sm font-medium text-white">
                 {info.addressValue}
               </p>
+              <p className="mt-2.5 text-xs font-mono uppercase tracking-wider text-emerald-200/65">
+                {info.factoryLabel}
+              </p>
+              <p className="mt-0.5 text-sm font-medium text-white">
+                {info.factoryValue}
+              </p>
             </div>
           </div>
 
@@ -64,7 +70,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
                 {info.phoneLabel}
               </p>
               <a
-                href="tel:+212523324890"
+                href="tel:+212661518727"
                 dir="ltr"
                 className="mt-0.5 inline-block text-sm font-mono font-semibold text-white hover:text-[#6EE7B7] transition-colors"
               >
@@ -82,7 +88,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
                 {info.emailLabel}
               </p>
               <a
-                href="mailto:contact@befaplast.ma"
+                href="mailto:befaplast@gmail.com"
                 dir="ltr"
                 className="mt-0.5 inline-block text-sm font-medium text-white hover:text-[#6EE7B7] transition-colors"
               >
@@ -106,7 +112,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
 
         <div className="mt-7 pt-6 border-t border-emerald-400/15">
           <a
-            href="https://wa.me/212661489230"
+            href="https://wa.me/212661518727"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-[#10B981] hover:bg-[#059669] text-white px-4 py-3 text-sm font-semibold shadow-sm transition-colors"
@@ -132,7 +138,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
             </div>
           </div>
           <a
-            href="https://www.google.com/maps/search/?api=1&query=144+Rue+Mohamed+Smiha+Casablanca"
+            href="https://www.google.com/maps/search/?api=1&query=Sidi+Hajjaj+Oued+Hassar+Tit+Mellil+Casablanca"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Google Maps"
@@ -144,7 +150,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
         </div>
 
         <a
-          href="https://www.google.com/maps/search/?api=1&query=144+Rue+Mohamed+Smiha+Casablanca"
+          href="https://www.google.com/maps/search/?api=1&query=Sidi+Hajjaj+Oued+Hassar+Tit+Mellil+Casablanca"
           target="_blank"
           rel="noopener noreferrer"
           className="block relative h-52 w-full bg-[#062019] overflow-hidden group"
@@ -292,7 +298,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
               fontFamily="sans-serif"
               fontWeight="700"
             >
-              BEFAPLAST · 144 Med Smiha
+              BEFAPLAST · Tit Mellil
             </text>
             <text
               x="294"
@@ -301,7 +307,7 @@ export function ContactInfoCard({ dict }: ContactInfoCardProps) {
               fontSize="9"
               fontFamily="monospace"
             >
-              33.5932° N, 7.6087° W
+              Sidi Hajjaj · Oued Hassar
             </text>
           </svg>
         </a>

@@ -44,7 +44,7 @@ export function QuoteForm({ dict }: QuoteFormProps) {
     }, 300);
   };
 
-  const whatsappSummaryUrl = `https://wa.me/212661489230?text=${encodeURIComponent(
+  const whatsappSummaryUrl = `https://wa.me/212661518727?text=${encodeURIComponent(
     `Bonjour BEFAPLAST (${referenceId})\nNom: ${formState.fullName}\nSociété: ${formState.company}\nEmail: ${formState.email}\nTéléphone: ${formState.phone}\nProcédé: ${formState.process}\nProjet: ${formState.message}`
   )}`;
 

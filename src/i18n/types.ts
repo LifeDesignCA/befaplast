@@ -192,6 +192,8 @@ export interface Dictionary {
     subtitle: string;
     addressLabel: string;
     addressValue: string;
+    factoryLabel: string;
+    factoryValue: string;
     iceLabel: string;
     iceValue: string;
     phoneLabel: string;

@@ -76,7 +76,7 @@ const showcaseByLang: Record<Locale, SiteShowcaseCopy> = {
       "Presses à injecter thermoplastiques — capacité de 50 à 450 Tonnes avec robots de déchargement",
       "Lignes de thermoformage automatique — épaisseurs de 0,25 à 6 mm (format jusqu'à 1 200 × 800 mm)",
       "Fabrication de plateaux de manutention ESD, calages antichocs et blisters PET / rPET",
-      "Unité industrielle de 3 200 m² en Zone Industrielle Sud-Ouest, Mohammedia (cadence 24/7 — 3×8)",
+      "Unité industrielle à Douar Ouled Bouaziz, Sidi Hajjaj, Oued Hassar, Tit Mellil — Casablanca",
       "Atelier dédié maintenance préventive des moules et ajustage CNC",
       "Laboratoire interne de contrôle dimensionnel, pondéral et traçabilité matière",
       "Station de broyage et valorisation en boucle fermée des chutes de production",
@@ -165,7 +165,7 @@ const showcaseByLang: Record<Locale, SiteShowcaseCopy> = {
       "Thermoplastic injection presses — 50 to 450 Tons clamping force with robotic pick-and-place",
       "Automated thermoforming lines — 0.25 to 6 mm sheet thickness (up to 1,200 × 800 mm)",
       "ESD handling trays, shock-absorbing dunnage inserts, and crystal PET / rPET blisters",
-      "3,200 m² industrial facility in South-West Industrial Zone, Mohammedia (24/7 — 3-shift output)",
+      "Industrial plant in Douar Ouled Bouaziz, Sidi Hajjaj, Oued Hassar, Tit Mellil — Casablanca",
       "Dedicated mold maintenance workshop and precision CNC adjustments",
       "In-house dimensional metrology, weight verification, and full polymer lot traceability",
       "Closed-loop internal regrinding station for zero-waste production runs",
@@ -254,7 +254,7 @@ const showcaseByLang: Record<Locale, SiteShowcaseCopy> = {
       "مكابس حقن بلاستيكي بقدرة من 50 إلى 450 طن مزودة بروبوتات تفريغ آلي",
       "خطوط تشكيل حراري أوتوماتيكية بسماكات من 0,25 إلى 6 مم (حتى أبعاد 1,200 × 800 مم)",
       "تصنيع صواني المناولة المضادة للكهرباء الساكنة ESD وحشوات الحماية وعبوات PET / rPET",
-      "وحدة صناعية بمساحة 3,200 م² بالمنطقة الصناعية الجنوبية الغربية بالمحمدية (عمل متواصل 24/7)",
+      "وحدة صناعية بدوار أولاد بوعزيز، سيدي حجاج، واد حصار، تيط مليل — الدار البيضاء",
       "ورشة مخصصة للصيانة الوقائية للقوالب والضبط الدقيق CNC",
       "مختبر داخلي للقياس المتري ومراقبة الوزن والتتبع الكامل لدفعات البوليمر",
       "محطة طحن وإعادة تثمين داخلية في دائرة مغلقة لبقايا الإنتاج",
@@ -397,10 +397,24 @@ export default async function HomePage({
                   {s.contactCardTitle}
                 </h2>
 
-                <div className="mt-5 space-y-4 text-xs sm:text-[13px] text-slate-600 leading-relaxed">
-                  <p className="font-semibold text-[#0F2942] uppercase">
-                    {dict.contactInfo.addressValue}
-                  </p>
+                <div className="mt-5 space-y-3.5 text-xs sm:text-[13px] text-slate-600 leading-relaxed">
+                  <div>
+                    <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400">
+                      {dict.contactInfo.addressLabel}
+                    </p>
+                    <p className="font-semibold text-[#0F2942] mt-0.5">
+                      {dict.contactInfo.addressValue}
+                    </p>
+                  </div>
+
+                  <div>
+                    <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400">
+                      {dict.contactInfo.factoryLabel}
+                    </p>
+                    <p className="font-semibold text-[#0F2942] mt-0.5">
+                      {dict.contactInfo.factoryValue}
+                    </p>
+                  </div>
 
                   <div>
                     <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400">
@@ -423,12 +437,25 @@ export default async function HomePage({
                       {s.factoryPhoneLabel}
                     </p>
                     <a
-                      href="tel:+212523324890"
+                      href="tel:+212661518727"
                       dir="ltr"
                       className="mt-0.5 inline-flex items-center gap-1.5 font-mono text-sm font-bold text-[#0F2942] hover:text-[#059669] transition-colors"
                     >
                       <Phone className="w-3.5 h-3.5 text-[#059669]" />
                       {dict.contactInfo.phoneValue}
+                    </a>
+                  </div>
+
+                  <div>
+                    <p className="text-[11px] text-slate-500">
+                      {dict.contactInfo.emailLabel}
+                    </p>
+                    <a
+                      href="mailto:befaplast@gmail.com"
+                      dir="ltr"
+                      className="mt-0.5 inline-block text-xs font-semibold text-[#059669] hover:underline"
+                    >
+                      {dict.contactInfo.emailValue}
                     </a>
                   </div>
                 </div>
@@ -443,7 +470,7 @@ export default async function HomePage({
                   <span>{s.emailAction}</span>
                 </a>
                 <a
-                  href="https://wa.me/212661489230"
+                  href="https://wa.me/212661518727"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 hover:text-[#059669] transition-colors"

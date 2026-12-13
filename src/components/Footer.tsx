@@ -117,7 +117,20 @@ export function Footer({ lang, dict }: FooterProps) {
             <ul className="space-y-3 text-sm text-slate-400">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#34D399] shrink-0 mt-0.5" />
-                <span>{dict.contactInfo.addressValue}</span>
+                <div className="space-y-1 text-xs leading-relaxed">
+                  <p>
+                    <span className="font-semibold text-white">
+                      {dict.contactInfo.addressLabel} :
+                    </span>{" "}
+                    {dict.contactInfo.addressValue}
+                  </p>
+                  <p>
+                    <span className="font-semibold text-white">
+                      {dict.contactInfo.factoryLabel} :
+                    </span>{" "}
+                    {dict.contactInfo.factoryValue}
+                  </p>
+                </div>
               </li>
               <li className="text-xs font-mono text-emerald-200/80 ps-6" dir="ltr">
                 {dict.contactInfo.iceLabel} : {dict.contactInfo.iceValue}
@@ -125,7 +138,7 @@ export function Footer({ lang, dict }: FooterProps) {
               <li className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-[#84CC16] shrink-0" />
                 <a
-                  href="tel:+212523324890"
+                  href="tel:+212661518727"
                   dir="ltr"
                   className="hover:text-white transition-colors font-mono text-xs"
                 >
@@ -135,7 +148,7 @@ export function Footer({ lang, dict }: FooterProps) {
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#34D399] shrink-0" />
                 <a
-                  href="mailto:contact@befaplast.ma"
+                  href="mailto:befaplast@gmail.com"
                   dir="ltr"
                   className="hover:text-white transition-colors"
                 >

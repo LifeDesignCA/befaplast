@@ -17,7 +17,7 @@ export function FloatingQuickActions({ lang }: FloatingQuickActionsProps) {
   return (
     <div className="fixed end-4 bottom-6 z-40 flex flex-col gap-2.5">
       <a
-        href="https://wa.me/212661489230"
+        href="https://wa.me/212661518727"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="WhatsApp BEFAPLAST"

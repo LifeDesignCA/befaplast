@@ -60,7 +60,7 @@ export function MinimalContactSection({ lang, dict }: MinimalContactSectionProps
     setSubmittedRef(ref);
   };
 
-  const whatsappUrl = `https://wa.me/212661489230?text=${encodeURIComponent(
+  const whatsappUrl = `https://wa.me/212661518727?text=${encodeURIComponent(
     `Bonjour BEFAPLAST (${submittedRef ?? "Contact"})\nNom: ${form.fullName}\nSociété: ${form.company}\nEmail: ${form.email}\nTél: ${form.phone}\nObjet: ${form.subject}\nMessage: ${form.message}`
   )}`;
 
@@ -77,6 +77,13 @@ export function MinimalContactSection({ lang, dict }: MinimalContactSectionProps
                   {dict.contactInfo.addressLabel}
                 </p>
                 <p className="leading-relaxed">{dict.contactInfo.addressValue}</p>
+              </div>
+
+              <div className="space-y-1.5">
+                <p className="font-bold text-[#0F2942] uppercase tracking-wider text-xs">
+                  {dict.contactInfo.factoryLabel}
+                </p>
+                <p className="leading-relaxed">{dict.contactInfo.factoryValue}</p>
               </div>
 
               <div className="space-y-1">
@@ -100,7 +107,7 @@ export function MinimalContactSection({ lang, dict }: MinimalContactSectionProps
                   {dict.contactInfo.phoneLabel}
                 </p>
                 <a
-                  href="tel:+212523324890"
+                  href="tel:+212661518727"
                   dir="ltr"
                   className="inline-block font-mono font-semibold text-[#059669] hover:underline"
                 >
@@ -113,7 +120,7 @@ export function MinimalContactSection({ lang, dict }: MinimalContactSectionProps
                   {dict.contactInfo.emailLabel}
                 </p>
                 <a
-                  href="mailto:contact@befaplast.ma"
+                  href="mailto:befaplast@gmail.com"
                   dir="ltr"
                   className="inline-block font-medium text-[#059669] hover:underline"
                 >
@@ -123,7 +130,7 @@ export function MinimalContactSection({ lang, dict }: MinimalContactSectionProps
 
               <div className="pt-2">
                 <a
-                  href="https://wa.me/212661489230"
+                  href="https://wa.me/212661518727"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-md bg-[#10B981] hover:bg-[#059669] text-white px-4 py-2.5 text-xs font-bold transition-colors"
@@ -313,7 +320,7 @@ export function MinimalContactSection({ lang, dict }: MinimalContactSectionProps
             {copy.heading}
           </h3>
           <a
-            href={`mailto:contact@befaplast.ma?subject=${encodeURIComponent(copy.subject)}`}
+            href={`mailto:befaplast@gmail.com?subject=${encodeURIComponent(copy.subject)}`}
             className="inline-flex items-center gap-2 text-sm font-semibold text-[#0F2942] hover:text-[#059669] transition-colors"
           >
             <Briefcase className="w-4 h-4 text-[#059669]" />

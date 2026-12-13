@@ -106,7 +106,7 @@ export function Header({ lang, dict }: HeaderProps) {
           {/* Desktop Right Actions */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="tel:+212523324890"
+              href="tel:+212661518727"
               dir="ltr"
               className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-slate-600 hover:text-[#059669] transition-colors"
             >
