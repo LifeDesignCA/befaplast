@@ -61,19 +61,29 @@ export async function generateMetadata({
   const dict = getDictionary(resolvedLang);
 
   return {
+    metadataBase: new URL("https://befaplast.com"),
     title: dict.meta.title,
     description: dict.meta.description,
     alternates: {
       languages: {
-        fr: "/fr",
-        ar: "/ar",
-        en: "/en",
+        fr: "/fr/",
+        ar: "/ar/",
+        en: "/en/",
       },
     },
     openGraph: {
       title: dict.meta.title,
       description: dict.meta.description,
       siteName: dict.meta.siteName,
+      url: `https://befaplast.com/${resolvedLang}/`,
+      images: [
+        {
+          url: "/images/factory-exterior.jpg",
+          width: 1200,
+          height: 675,
+          alt: dict.meta.siteName,
+        },
+      ],
       locale: resolvedLang === "ar" ? "ar_MA" : resolvedLang === "en" ? "en_US" : "fr_MA",
       type: "website",
     },
